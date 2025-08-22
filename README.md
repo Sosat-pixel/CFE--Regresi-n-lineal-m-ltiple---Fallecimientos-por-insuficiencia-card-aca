@@ -20,7 +20,9 @@ El modelo fue entrenado para identificar cuándo la probabilidad de fallecimient
 
 En conclusión, los datos confirman la hipótesis de que, a mayor edad y menor tiempo de seguimiento, la probabilidad de fallecimiento es considerablemente más alta. Esto se debe a que la edad es un factor de riesgo clave, y el riesgo es especialmente alto justo después del diagnóstico. La gráfica del modelo visualiza claramente esta relación, mostrando un aumento exponencial del riesgo a medida que la edad avanza.
 
-Gráfico: 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+GRÁFICO: 
 
 
 <img width="551" height="466" alt="Screenshot 2025-08-21 225543" src="https://github.com/user-attachments/assets/4fafb7d2-927f-403b-81f3-64ac8c458c27" />
