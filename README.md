@@ -1,5 +1,6 @@
 # CFE-Regresión lineal múltiple Fallecimientos por insuficiencia cardiaca 
 Modelo sencillo programado en Python para el aprendizaje de la regresión lineal múltiple.
+
 ![ia](https://github.com/user-attachments/assets/d218f079-152b-472c-99ee-4c6bc31e07ad)
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
