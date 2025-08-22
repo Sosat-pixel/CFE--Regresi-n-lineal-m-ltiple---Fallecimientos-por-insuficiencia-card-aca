@@ -14,7 +14,9 @@ Edad en la cual la probabilidad pasa el umbral: 60
 Tiempo de seguimiento (en días) donde se pasa el umbral: 1 (luego de 60) 
 
 
+
 El modelo fue entrenado para identificar cuándo la probabilidad de fallecimiento supera el 70%. Los resultados mostraron que este umbral se alcanza cuando el paciente tiene 60 años. Además, el modelo predice que, a partir de esta edad, la probabilidad de fallecimiento sube rápidamente, incluso tan pronto como el primer día de seguimiento.
+
 
 En conclusión, los datos confirman la hipótesis de que, a mayor edad y menor tiempo de seguimiento, la probabilidad de fallecimiento es considerablemente más alta. Esto se debe a que la edad es un factor de riesgo clave, y el riesgo es especialmente alto justo después del diagnóstico. La gráfica del modelo visualiza claramente esta relación, mostrando un aumento exponencial del riesgo a medida que la edad avanza.
 
