@@ -8,7 +8,9 @@ En este informe describimos un modelo de regresión lineal múltiple que calcula
 INFORME:
 
 Probabilidad estudiada: > 70%
+
 Edad en la cual la probabilidad pasa el umbral: 60
+
 Tiempo de seguimiento (en días) donde se pasa el umbral: 1 (luego de 60) 
 
 
