@@ -1,6 +1,8 @@
 # CFE-Regresión lineal múltiple Fallecimientos por insuficiencia cardiaca
 Modelo sencillo programado en Python para el aprendizaje de la regresión lineal múltiple.
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 En este informe informe describimos un modelo de regresión lineal múltiple que calcula la probabilidad de fallecimiento por insuficiencia cardíaca basándose en la edad y el tiempo de seguimiento de un paciente.
 
 INFORME:
